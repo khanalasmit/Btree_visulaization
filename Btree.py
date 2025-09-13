@@ -2,7 +2,7 @@ import bisect
 from graphviz import Digraph
 
 
-
+#node for the btree
 class Node:
     def __init__(self, key=None):
         self.keys = []
@@ -10,6 +10,9 @@ class Node:
         self.parent = None
         if key is not None:
             self.keys.append(key)
+
+
+#Btree class
 
 class B_tree:
     def __init__(self, order):

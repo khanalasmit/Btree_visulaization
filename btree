@@ -1,0 +1,6 @@
+// B-Tree
+digraph {
+	0 [label=" 42 | 55 | 455 " shape=record]
+	0 [label=" 42 | 455 " shape=record]
+	0 [label=" 455 " shape=record]
+}
