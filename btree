@@ -1,6 +1,122 @@
 // B-Tree
 digraph {
-	0 [label=" 42 | 55 | 455 " shape=record]
-	0 [label=" 42 | 455 " shape=record]
-	0 [label=" 455 " shape=record]
+	0 [label=" 55 " shape=record]
+	0 -> 1
+	1 [label=" 19 | 26 " shape=record]
+	1 -> 2
+	2 [label=" 4 | 5 | 11 | 12 " shape=record]
+	1 -> 3
+	3 [label=" 23 | 25 " shape=record]
+	1 -> 4
+	4 [label=" 27 | 29 " shape=record]
+	0 -> 5
+	5 [label=" 57 | 65 " shape=record]
+	5 -> 6
+	6 [label=" 56 " shape=record]
+	5 -> 7
+	7 [label=" 58 | 59 " shape=record]
+	5 -> 8
+	8 [label=" 67 | 69 " shape=record]
+	8 [label=" 55 " shape=record]
+	8 -> 9
+	9 [label=" 19 | 26 " shape=record]
+	9 -> 10
+	10 [label=" 4 | 5 | 11 " shape=record]
+	9 -> 11
+	11 [label=" 23 | 25 " shape=record]
+	9 -> 12
+	12 [label=" 27 | 29 " shape=record]
+	8 -> 13
+	13 [label=" 57 | 65 " shape=record]
+	13 -> 14
+	14 [label=" 56 " shape=record]
+	13 -> 15
+	15 [label=" 58 | 59 " shape=record]
+	13 -> 16
+	16 [label=" 67 | 69 " shape=record]
+	16 [label=" 55 " shape=record]
+	16 -> 17
+	17 [label=" 19 | 26 " shape=record]
+	17 -> 18
+	18 [label=" 4 | 5 | 11 " shape=record]
+	17 -> 19
+	19 [label=" 23 | 25 " shape=record]
+	17 -> 20
+	20 [label=" 27 | 29 " shape=record]
+	16 -> 21
+	21 [label=" 57 | 65 " shape=record]
+	21 -> 22
+	22 [label=" 56 " shape=record]
+	21 -> 23
+	23 [label=" 58 | 59 " shape=record]
+	21 -> 24
+	24 [label=" 67 | 69 " shape=record]
+	24 [label=" 55 " shape=record]
+	24 -> 25
+	25 [label=" 19 | 26 " shape=record]
+	25 -> 26
+	26 [label=" 4 | 5 | 11 " shape=record]
+	25 -> 27
+	27 [label=" 23 | 25 " shape=record]
+	25 -> 28
+	28 [label=" 27 | 29 " shape=record]
+	24 -> 29
+	29 [label=" 57 | 65 " shape=record]
+	29 -> 30
+	30 [label=" 56 " shape=record]
+	29 -> 31
+	31 [label=" 58 | 59 " shape=record]
+	29 -> 32
+	32 [label=" 67 | 69 " shape=record]
+	32 [label=" 55 " shape=record]
+	32 -> 33
+	33 [label=" 19 | 26 " shape=record]
+	33 -> 34
+	34 [label=" 4 | 5 | 11 " shape=record]
+	33 -> 35
+	35 [label=" 23 | 25 " shape=record]
+	33 -> 36
+	36 [label=" 27 | 29 " shape=record]
+	32 -> 37
+	37 [label=" 57 | 65 " shape=record]
+	37 -> 38
+	38 [label=" 56 " shape=record]
+	37 -> 39
+	39 [label=" 58 | 59 " shape=record]
+	37 -> 40
+	40 [label=" 67 | 69 " shape=record]
+	40 [label=" 55 " shape=record]
+	40 -> 41
+	41 [label=" 19 | 26 " shape=record]
+	41 -> 42
+	42 [label=" 4 | 5 | 11 " shape=record]
+	41 -> 43
+	43 [label=" 23 | 25 " shape=record]
+	41 -> 44
+	44 [label=" 27 | 29 " shape=record]
+	40 -> 45
+	45 [label=" 57 | 65 " shape=record]
+	45 -> 46
+	46 [label=" 56 " shape=record]
+	45 -> 47
+	47 [label=" 58 | 59 " shape=record]
+	45 -> 48
+	48 [label=" 67 | 69 " shape=record]
+	48 [label=" 55 " shape=record]
+	48 -> 49
+	49 [label=" 19 | 26 " shape=record]
+	49 -> 50
+	50 [label=" 4 | 5 | 11 " shape=record]
+	49 -> 51
+	51 [label=" 23 | 25 " shape=record]
+	49 -> 52
+	52 [label=" 27 | 29 " shape=record]
+	48 -> 53
+	53 [label=" 57 | 65 " shape=record]
+	53 -> 54
+	54 [label=" 56 " shape=record]
+	53 -> 55
+	55 [label=" 58 | 59 " shape=record]
+	53 -> 56
+	56 [label=" 67 | 69 " shape=record]
 }
